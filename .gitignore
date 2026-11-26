@@ -1,0 +1,9 @@
+# base SQLite locale
+*.db
+
+# exécutables Go
+*.exe
+
+# front (aussi couvert par front/.gitignore)
+node_modules/
+dist/
